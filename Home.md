@@ -1,0 +1,2 @@
+Welcome to the school wiki
+This is the my first experince of writing words on github ,this is very onward and me writing only not choosing correct word to make some sence of sentences if anything i want to do with laptop then what things can i do can you tell , Elon Musk want to go Mars , because when he was a child reads more books of science friction and very deep desire for doing that things that make him to thing how this universe is big and make humans multiplanetry , like movies Avtar is most valuable movies in the world .
